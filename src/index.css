@@ -47,3 +47,5 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;backgro
 .atop{display:flex;align-items:center;gap:8px;background:#031f10;color:#fff;padding:10px 16px;border-radius:14px;margin-bottom:12px}.atop img{height:36px}.atop span{margin-left:auto;font-size:13px}
 .cards div:nth-child(2){background:linear-gradient(135deg,#16a34a,#15803d)}.cards div:nth-child(5){background:#06301c}.cards div:nth-child(6){background:linear-gradient(135deg,#f5b81c,#d99a0a);color:#06301c}
 .priv{background:#fff;color:#10241a;margin:0 20px 20px;border-radius:18px;padding:20px;font-size:14px}.priv h3{margin-top:0}
+
+.site .num.reserved{background:linear-gradient(#facc15,#ca8a04);color:#222;cursor:not-allowed}.site .num.paid{background:linear-gradient(#ef4444,#b91c1c);cursor:not-allowed}
