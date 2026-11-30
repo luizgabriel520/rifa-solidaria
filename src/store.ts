@@ -13,7 +13,7 @@ export type Person={name:string;phone:string};
 export type Op='reserve'|'pay'|'release'|'edit';
 
 export const PRICE=25,TOTAL=300,KEY='rifa-solidaria:v1',LOCK_KEY=KEY+':lock',CORRUPT_KEY=KEY+':corrupt';
-export const WHATSAPP='5567993230019'; // ATENÇÃO: confirmar com o organizador
+export const WHATSAPP='556798271650'; // +55 67 9827-1650 (organizador)
 export const MAX_NAME=80,MAX_PHONE=20,MAX_BACKUP_BYTES=512*1024,MAX_HISTORY=300,MIN_PASSWORD=8,MAX_PASSWORD=128;
 const PBKDF2_ITER=150000;
 const pad=(i:number)=>String(i).padStart(3,'0');
