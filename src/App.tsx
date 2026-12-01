@@ -1,6 +1,6 @@
 import {useState,useEffect} from 'react';
 import {motion,AnimatePresence,MotionConfig} from 'framer-motion';
-import {Heart,Copy,Check,MessageCircle,Download,Upload,Home,Lock,Ticket,Info,Trophy,Clover} from 'lucide-react';
+import {Heart,Copy,Check,MessageCircle,Download,Upload,Home,Lock,Ticket,Info,Trophy,Clover,Instagram} from 'lucide-react';
 import {load,save,apply,stats,brl,PRICE,WHATSAPP,KEY,MIN_PASSWORD,MAX_NAME,MAX_PHONE,MAX_BACKUP_BYTES,participantsCsv,financeCsv,backupJson,parseBackup,makeAuth,checkPassword,passwordProblem,lockRemaining,registerFail,resetFails,takeLoadIssue,logEvent,errMsg,cleanName,cleanPhone,type State,type Op,type Person} from './store';
 import {signIn,signOut,changePassword,fetchPublic,pullNumbers,pushNumbers} from './supabase';
 
@@ -45,7 +45,7 @@ function Public(){
    <p><b>Dados tratados:</b> nome, telefone e números escolhidos, informados por você ao organizador pelo WhatsApp. Esta página não grava nem envia esses dados a nenhum servidor: o formulário apenas monta a mensagem que você mesmo envia.</p>
    <p><b>Guarda e acesso:</b> o organizador registra os participantes em um painel restrito, apenas para controle da campanha. Os dados ficam em banco de dados protegido, acessível apenas ao organizador. Nomes e telefones <b>não</b> são exibidos publicamente: o site mostra só se cada número está disponível, reservado ou vendido.</p>
    <p><b>Seus direitos:</b> para consultar, corrigir ou pedir a exclusão dos seus dados, fale com o organizador pelo WhatsApp. Os dados são eliminados ao fim da campanha.</p></section>
-  <footer id="contato"><span><Heart className="inline size-4 mr-1 -mt-1 text-gold"/><i className="script">Obrigado por fazer parte desta corrente do bem!</i></span><span><a href="#privacidade">Privacidade</a> · Desenvolvido por <b>WEBPAGEART</b></span></footer></div></main>}
+  <footer id="contato"><span><Heart className="inline size-4 mr-1 -mt-1 text-gold"/><i className="script">Obrigado por fazer parte desta corrente do bem!</i></span><span><a href="#privacidade">Privacidade</a> · Desenvolvido por <b>WEBPAGEART</b> <a href="https://www.instagram.com/webpageart/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da WEBPAGEART" title="Conheça meus trabalhos no Instagram"><Instagram className="inline size-5 ml-1 -mt-1 text-gold"/></a></span></footer></div></main>}
 
 const IDLE_MS=10*60*1000;
 function Admin(){
